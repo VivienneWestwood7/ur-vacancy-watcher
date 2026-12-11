@@ -9,14 +9,18 @@
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4550.html": [],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_4590.html": [],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5060.html": [],
-  "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5070.html": [],
+  "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5070.html": [
+    "20_5070_000030311"
+  ],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5080.html": [
     "20_5080_000030303",
     "20_5080_000030403"
   ],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5100.html": [],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5280.html": [],
-  "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6250.html": [],
+  "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6250.html": [
+    "20_6250_000050101"
+  ],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6260.html": [],
   "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_7130.html": []
 }
